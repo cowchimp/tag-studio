@@ -2,6 +2,8 @@
 
 Change the image on a StarTag MS01 from your browser. No app, account, backend, or build step is required by the site. Images are processed locally and sent directly to the selected tag over Bluetooth.
 
+> **AI-generated code:** This project was built with an AI coding agent. I haven’t personally reviewed the code. It has been tested on my StarTag MS01, but use it at your own risk.
+
 ## Use
 
 1. Open the site in a browser that supports Web Bluetooth.
